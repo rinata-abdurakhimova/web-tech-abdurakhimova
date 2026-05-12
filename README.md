@@ -1,1 +1,2 @@
-# web-tech-abdurakhimova
+Абдурахімова Ріната
+2 група
